@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "project": "project-13119216",
+  "generated_at": "2026-08-21 14:08:11",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/anime/fei-se-zhi-ren",
+    "/anime/gu-du-wu-yu",
+    "/anime/huan-tuo-she-tuan",
+    "/anime/ji-feng-jing-ji",
+    "/anime/ji-guang-zhan-dui",
+    "/anime/ji-xie-ji-yuan",
+    "/anime/jue-xing-zhi-ge",
+    "/anime/lian-lian-xia-ri",
+    "/anime/mi-gong-shou-wei",
+    "/anime/shen-yuan-hui-lang",
+    "/anime/wen-nuan-huang-hun",
+    "/anime/xiao-yuan-zhen-tan",
+    "/anime/xing-hai-peng-ren",
+    "/anime/xingqiong-hui-xiang",
+    "/find",
+    "/topics"
+  ],
+  "route_count": 18,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
